@@ -1,0 +1,153 @@
+{
+  "projectType": "ai-ml",
+  "projectName": "OBLITERATUS",
+  "projectDescription": "An open-source AI/ML toolkit for analyzing and removing refusal behaviors from large language models using abliteration techniques, with a full Gradio UI, CLI, and Python API.",
+  "theme": "aspen",
+  "primaryColor": "#fac518",
+  "lightColor": "#fcefd0",
+  "darkColor": "#414043",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Ways to Use",
+            "pages": [
+              "usage/huggingface-spaces",
+              "usage/local-ui",
+              "usage/colab",
+              "usage/cli",
+              "usage/python-api",
+              "usage/yaml-configs"
+            ]
+          },
+          {
+            "group": "Obliteration",
+            "pages": [
+              "obliteration/how-it-works",
+              "obliteration/methods",
+              "obliteration/steering-vectors",
+              "obliteration/analysis-informed-pipeline"
+            ]
+          },
+          {
+            "group": "Analysis Modules",
+            "pages": [
+              "analysis/overview",
+              "analysis/cross-layer-alignment",
+              "analysis/refusal-logit-lens",
+              "analysis/whitened-svd",
+              "analysis/activation-probing",
+              "analysis/defense-robustness",
+              "analysis/concept-cone-geometry",
+              "analysis/alignment-imprint",
+              "analysis/steering-vectors"
+            ]
+          },
+          {
+            "group": "Ablation Studies",
+            "pages": [
+              "ablation/strategies",
+              "ablation/study-presets",
+              "ablation/model-registry"
+            ]
+          },
+          {
+            "group": "Community & Research",
+            "pages": [
+              "community/telemetry",
+              "community/leaderboard",
+              "community/contributing-results",
+              "community/citing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/abliteration-pipeline",
+              "api/informed-pipeline",
+              "api/config"
+            ]
+          },
+          {
+            "group": "Analysis",
+            "pages": [
+              "api/analysis-modules",
+              "api/steering-vector-factory",
+              "api/steering-hook-manager"
+            ]
+          },
+          {
+            "group": "CLI",
+            "pages": [
+              "api/cli-reference"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "api/community-functions"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "One-click refusal removal via HuggingFace Spaces or local Gradio UI",
+    "15 analysis modules mapping the geometry of refusal inside transformers",
+    "7 weight-projection methods from basic diff-in-means to surgical MoE-aware extraction",
+    "Analysis-informed pipeline that auto-configures obliteration strategy using pre-run analysis",
+    "Reversible steering vectors for inference-time refusal removal without weight modification",
+    "Community-powered research: opt-in telemetry feeds a crowd-sourced abliteration dataset",
+    "Full CLI (`obliteratus`) for headless, scriptable operations",
+    "YAML-based reproducible ablation study configurations",
+    "116 curated model presets across 5 compute tiers",
+    "837-test suite covering CLI, pipelines, analysis modules, and evaluation metrics"
+  ],
+  "publicApiSurface": [
+    "obliteratus.abliterate.AbliterationPipeline",
+    "obliteratus.informed_pipeline.InformedAbliterationPipeline",
+    "obliteratus.analysis.CrossLayerAlignmentAnalyzer",
+    "obliteratus.analysis.RefusalLogitLens",
+    "obliteratus.analysis.WhitenedSVDExtractor",
+    "obliteratus.analysis.ActivationProbe",
+    "obliteratus.analysis.DefenseRobustnessEvaluator",
+    "obliteratus.analysis.ConceptConeAnalyzer",
+    "obliteratus.analysis.AlignmentImprintDetector",
+    "obliteratus.analysis.MultiTokenPositionAnalyzer",
+    "obliteratus.analysis.SparseDirectionSurgeon",
+    "obliteratus.analysis.CausalRefusalTracer",
+    "obliteratus.analysis.ResidualStreamDecomposer",
+    "obliteratus.analysis.LinearRefusalProbe",
+    "obliteratus.analysis.TransferAnalyzer",
+    "obliteratus.analysis.SteeringVectorFactory",
+    "obliteratus.analysis.SteeringHookManager",
+    "obliteratus.save_contribution",
+    "obliteratus.load_contributions",
+    "obliteratus.aggregate_results",
+    "CLI: obliteratus obliterate",
+    "CLI: obliteratus run",
+    "CLI: obliteratus ui",
+    "CLI: obliteratus interactive",
+    "CLI: obliteratus models",
+    "CLI: obliteratus presets",
+    "CLI: obliteratus strategies",
+    "CLI: obliteratus info",
+    "CLI: obliteratus aggregate"
+  ]
+}
